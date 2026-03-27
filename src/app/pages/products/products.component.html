@@ -1,0 +1,12 @@
+<h3>Products</h3>
+
+<ul>
+  <li *ngFor="let p of products">
+    {{p.name}} - {{p.price}}
+
+    <a [routerLink]="['/product', p.id]">
+      View Details
+    </a>
+
+  </li>
+</ul>

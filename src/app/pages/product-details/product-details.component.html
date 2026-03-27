@@ -1,0 +1,9 @@
+<h3>Product Details</h3>
+
+<div *ngIf="product">
+  <p>ID : {{product.id}}</p>
+  <p>Name : {{product.name}}</p>
+  <p>Price : {{product.price}}</p>
+</div>
+
+<a routerLink="/products">Back</a>
